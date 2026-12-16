@@ -1,0 +1,112 @@
+html {
+    min-height: 100%;
+    } 
+ 
+    body {
+background: url(images/fon4.jpg) no-repeat fixed; 
+background-size: 100% 100%;
+    }
+.knopka{
+    position: fixed;
+    right:15px;
+    bottom: 20px;
+    width: 50px;
+    text-align: center;
+    line-height: 45px;
+
+
+}
+header{ 
+    background: url(images/fon.jpg) center center no-repeat;  
+    color:#103206; text-align: center; background-size:cover;
+    padding: 105px 20px 40px 20px;
+    height:450px;
+}
+header>h1{
+    font-size: 3.75em; font-family: 'Raleway'  sans-serif; margin-bottom:25px;
+    text-shadow: 1px 1px 2px black, 0 0 3px yellow;
+}
+header>h2{
+    font-size: 2.5em; margin-bottom: 50px; font-style: italic;
+    text-shadow: 1px 1px 2px black, 0 0 3px yellow;
+}
+header>p{
+    font-size: 0.75em;
+}
+
+.subscribe{
+    background: rgba(61, 58, 58, 0.65); display:table; padding: 20px; margin: 0 auto 10px auto;border-radius: 5px;
+}
+.subscribe input{
+    float:left;
+}
+.subscibe input [ type="text"] ,subscribe input[type="email"]{
+    padding: 0; border: 0; width: 320px; margin-right: 10px; font-family:  'Open Sans', sans-serif ;font-size: 1em;  padding: 12px 20px 13px 20px;
+    box-sizing: border-box;
+}
+.subscibe input [ type="submit"]{
+    background:#ae2c52 ; border: 0; color:#fff; font-size: 1.25em; font-family: 'Open Sans', sans-serif ; font-weight:700; padding: 10px 35px;
+    cursor:pointer;
+}
+.menu{
+    min-width:400px;  max-width:1000px; margin:20px auto;
+     } 
+.menu ul {
+       background:  url(images/bg_subscribe.png )repeat-x; display:table-row ;
+ }
+ .menu ul li {
+   display: table-cell; width: auto; height: 50 px;
+   text-decoration: none;
+ }
+ .menu ul li a {
+         color: rgb(0, 0, 0); font: 100; font: 14 px Verdana; height: 50px; display: table-cell; width: 1000px;        
+ vertical-align: middle; 
+ text-decoration: none;                          
+ }
+ .menu ul li a :hover{
+   color:#336699;
+
+ }
+
+
+
+article{
+  max-width: 900px; margin: 0 auto; padding: 50px 20px;
+}
+article>h1{
+    font-size: 2.75em;text-align: center; margin-bottom: 25px;
+}
+content>h1{
+    text-align: center;
+
+}
+article>p{
+    font-size: 1.25em; 
+    margin-bottom: 30px;
+}
+.img-left{
+    float: left; margin: 0 30px 20px 0;
+}
+.subscribe input [ type="text"]  .subscribe input [ type="email"] {
+    width: 260px;
+}
+.subscribe input[ tupe="text"] .subscibe input [ type="email"] {
+    width: 320px; display: block; float: none;margin-right: 0; margin-bottom: 10px; 
+}
+.subscibe input [ type="text"]  .subscribe input [ type="email"] {
+    width: 240px;
+}
+table{
+
+    width: 900px;
+    margin:0 auto;
+}
+td{
+    
+    vertical-align: top;
+}
+td img{
+    width: 240px;
+    height:auto;
+}
+
